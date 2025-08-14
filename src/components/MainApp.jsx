@@ -7,7 +7,7 @@ import Value from "./Value";
 import hiddenCancel from "../redux/hiddenCancel";
 import { v4 as uuidv4 } from 'uuid';
 import './mode.css'
- 
+
 export const MainApp = () => {
   const dispatch = useDispatch();
   const { value: _numberValue, userValue, userPrice } = useSelector((state) => state.number);
@@ -33,6 +33,8 @@ export const MainApp = () => {
 
   return (
     <>
+      <h2>10. Redux</h2>
+      <h3>10.1 Редактирование</h3>
       <div className="container">
         <div className="header">
           <form className="input-form" onSubmit={submitHandler}>
@@ -72,7 +74,7 @@ export const MainApp = () => {
           </form>
           <div className="button">
             <div>
-              <button onClick={() => {cancelButton()}} className={`cancel-button ${booleanValue ? '' : 'hidden'}`}>cancel</button>
+              <button onClick={() => { cancelButton() }} className={`cancel-button ${booleanValue ? '' : 'hidden'}`}>cancel</button>
             </div>
           </div>
         </div>
