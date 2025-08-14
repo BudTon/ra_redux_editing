@@ -17,17 +17,15 @@ const initialState = {
   booleanValue: false,
 };
 
-const numberReducer = (state = initialState, action) => {
+export default function numberReducer (state = initialState, action) {
   switch (action.type) {
 
     case NEW_DATA:
-      state.value.map(item => console.log(item[0], ' - state.value'));
-      console.log(action.payload[0].id, ' - action.payload.id');
       return {
         ...state,
         userId: undefined,
         value: [...state.value, action.payload]
-      }
+      };
 
     case UP_DATA:
       return {
@@ -35,7 +33,7 @@ const numberReducer = (state = initialState, action) => {
         userId: action.payload[0].id,
         userValue: action.payload[1].item,
         userPrice: action.payload[2].price
-      }
+      };
 
     case CHANGE_DATA:
       state.value.map(item => {
@@ -47,25 +45,25 @@ const numberReducer = (state = initialState, action) => {
       return {
         ...state,
         userId: undefined
-      }
+      };
 
     case CANCEL_BUTTON:
       return {
         ...state,
         userId: undefined
-      }
+      };
 
     case SET_USER_VALUE:
       return {
         ...state,
         userValue: action.payload,
-      }
+      };
 
     case SET_PRICE:
       return {
         ...state,
         userPrice: action.payload,
-      }
+      };
 
     case DELETE_ITEM:
       return {
@@ -81,7 +79,6 @@ const numberReducer = (state = initialState, action) => {
 
     default:
       return state;
-  }
-};
 
-export default numberReducer;
+  };
+};

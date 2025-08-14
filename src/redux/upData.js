@@ -1,18 +1,8 @@
-import { UP_DATA, SET_USER_VALUE } from "./actions"
-// import { useDispatch } from "react-redux"
+import { UP_DATA } from "./actions"
 
-const upData = (subArray) => {
-  // const dispatch = useDispatch();
-  // // console.log(number, ' - number');
-  // console.log(subArray);
-  // dispatch({
-    // type: SET_USER_VALUE,
-    // payload: subArray[1].item,
-  // })
+export default function upData (subArray) {
   return {
     type: UP_DATA,
     payload: subArray,
-  }
-}
-
-export default upData;
+  };
+};

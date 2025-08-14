@@ -4,5 +4,5 @@ export default function hiddenCancel(booleanValue) {
   return {
     type: TOGGLE_BOOLEAN,
     payload: booleanValue
-  }
+  };
 };

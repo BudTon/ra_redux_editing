@@ -1,16 +1,14 @@
 import './App.css';
-import { MainApp2 } from './components/MainApp';
+import { MainApp } from './components/MainApp';
 import Value from './components/Value';
 
 function App() {
   
   return (
     <div className="App">
-      {/* <MainApp /> */}
       <hr />
-      <MainApp2 />
+      <MainApp />
       <hr />
-      {/* <Value /> */}
     </div>
   );
 }

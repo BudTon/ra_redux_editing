@@ -5,4 +5,4 @@ export default function deleteItem(index) {
     type: DELETE_ITEM,
     payload: index
   };
-}
+};

@@ -23,7 +23,8 @@ export default function Value() {
             );
           }
           return null;
-        })}
+        }
+        )}
       </ul>
     );
   };

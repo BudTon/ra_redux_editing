@@ -8,7 +8,7 @@ import hiddenCancel from "../redux/hiddenCancel";
 import { v4 as uuidv4 } from 'uuid';
 import './mode.css'
  
-export const MainApp2 = () => {
+export const MainApp = () => {
   const dispatch = useDispatch();
   const { value: _numberValue, userValue, userPrice } = useSelector((state) => state.number);
 
