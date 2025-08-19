@@ -3,7 +3,8 @@
 
 [GITHUB Pages](https://BudTon.github.io/ra_redux_editing/)
 
-[![pages-build-deployment](https://github.com/BudTon/ra_redux_editing-json-fetch/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/BudTon/ra_redux_editing/actions/workflows/pages/pages-build-deployment)
+
+[![pages-build-deployment](https://github.com/BudTon/ra_redux_editing/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/BudTon/ra_redux_editing/actions/workflows/pages/pages-build-deployment)
 
 Этот проект не предполагает взаимодействия по протоколу HTTP и наличия серверной части.
 
